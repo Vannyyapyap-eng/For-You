@@ -1,1 +1,235 @@
-.
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#4b101f">
+
+    <title>Untuk Kak Shifa | Thank You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANIMASI KELopak BUNGA -->
+    <div class="petal-layer" id="petalLayer"></div>
+
+    <!-- HALAMAN PEMBUKA -->
+    <section class="screen intro-screen" id="introScreen">
+
+        <div class="card intro-card">
+
+            <div class="rose-mark">✿</div>
+
+            <p class="eyebrow">
+                A LITTLE NOTE OF APPRECIATION
+            </p>
+
+            <h1>
+                Untuk seseorang
+                <br>
+                <em>yang berarti.</em>
+            </h1>
+
+            <p class="intro-copy">
+                Ada ucapan terima kasih yang ingin disampaikan.
+                Tuliskan nama kakak terlebih dahulu untuk membuka
+                pesan kecil ini.
+            </p>
+
+            <form id="nameForm">
+
+                <input
+                    type="text"
+                    id="visitorName"
+                    maxlength="45"
+                    placeholder="Masukkan nama kakak..."
+                    required
+                >
+
+                <button type="submit">
+                    Buka Surat Kecil Ini ♡
+                </button>
+
+            </form>
+
+            <p class="tiny-note">
+                MADE WITH APPRECIATION
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- HALAMAN UCAPAN -->
+    <section class="screen letter-screen hidden" id="letterScreen">
+
+        <article class="letter-card">
+
+            <div class="top-flower">❀</div>
+
+            <p class="eyebrow reveal">
+                A LETTER FOR YOU
+            </p>
+
+            <h2 class="reveal">
+                Terima kasih,
+                <br>
+                <em>Kak Shifa.</em>
+            </h2>
+
+            <p class="to-line reveal">
+                Untuk <strong id="nameOutput"></strong>,
+                dengan penuh rasa hormat dan terima kasih.
+            </p>
+
+
+            <!-- FOTO UTAMA -->
+            <figure class="main-photo reveal">
+
+                <img
+                    src="shifa-utama.jpg"
+                    alt="Foto Kak Shifa"
+                >
+
+                <figcaption>
+                    A beautiful memory to remember.
+                </figcaption>
+
+            </figure>
+
+
+            <!-- UCAPAN -->
+            <div class="message reveal">
+
+                <p>
+                    Terima kasih banyak, Kak Shifa, atas segala
+                    bimbingan, arahan, ilmu, waktu, dan kesabaran
+                    yang telah diberikan selama ini.
+                </p>
+
+                <p>
+                    Terima kasih karena sudah bersedia membimbing,
+                    mengarahkan, dan berbagi banyak pengalaman
+                    berharga. Dari setiap nasihat dan proses yang
+                    dilalui, ada banyak hal yang bisa dipelajari
+                    dan dijadikan bekal untuk ke depannya.
+                </p>
+
+                <p>
+                    Mungkin ucapan ini sederhana, tetapi rasa
+                    terima kasih dan penghargaan atas semua yang
+                    Kakak berikan tidak sesederhana itu.
+                    Setiap bantuan dan kebaikan Kakak akan selalu
+                    menjadi bagian dari cerita yang berharga.
+                </p>
+
+                <p>
+                    Semoga segala kebaikan Kak Shifa dibalas
+                    dengan hal-hal yang jauh lebih indah.
+                    Semoga selalu diberi kesehatan, kebahagiaan,
+                    kemudahan dalam setiap urusan, dan kesuksesan
+                    dalam setiap langkah.
+                </p>
+
+            </div>
+
+
+            <!-- PENUTUP -->
+            <div class="closing reveal">
+
+                <span class="little-heart">♥</span>
+
+                <p>
+                    Terima kasih telah menjadi bagian
+                    dari perjalanan ini.
+                </p>
+
+                <small>
+                    WITH LOVE & GRATITUDE
+                </small>
+
+            </div>
+
+
+            <!-- GALERI KENANGAN -->
+            <section class="memories reveal">
+
+                <p class="eyebrow">
+                    LITTLE MOMENTS, BIG MEMORIES
+                </p>
+
+                <h3>
+                    Beberapa Kenangan
+                </h3>
+
+                <div class="memory-grid">
+
+                    <img src="kenangan-1.jpg" alt="Kenangan 1">
+
+                    <img src="kenangan-2.jpg" alt="Kenangan 2">
+
+                    <img src="kenangan-3.jpg" alt="Kenangan 3">
+
+                </div>
+
+            </section>
+
+
+            <!-- MUSIK -->
+            <section class="music-box reveal">
+
+                <p class="eyebrow">
+                    A SONG FOR THIS MOMENT
+                </p>
+
+                <h3 class="music-title">
+                    Sampai Jadi Debu
+                </h3>
+
+                <p class="artist">
+                    Banda Neira
+                </p>
+
+                <audio id="bgMusic" controls loop preload="none">
+
+                    <source
+                        src="sampai-jadi-debu.mp3"
+                        type="audio/mpeg"
+                    >
+
+                    Browser tidak mendukung pemutar audio.
+
+                </audio>
+
+                <small>
+                    Putar musik untuk menemani momen ini.
+                </small>
+
+            </section>
+
+
+            <button
+                class="back-button"
+                id="backButton"
+                type="button"
+            >
+                Kembali ke halaman awal
+            </button>
+
+        </article>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
