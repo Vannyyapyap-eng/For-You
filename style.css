@@ -1,4 +1,8 @@
 
+/* =================================
+   RESET & KONFIGURASI
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -26,7 +30,9 @@ body {
     overflow-x: hidden;
 }
 
-/* BACKGROUND */
+/* =================================
+   BACKGROUND
+================================= */
 
 .screen {
     min-height: 100vh;
@@ -54,7 +60,9 @@ body {
         );
 }
 
-/* CARD */
+/* =================================
+   CARD
+================================= */
 
 .card,
 .letter-card {
@@ -91,7 +99,9 @@ body {
     color: #98636a;
 }
 
-/* JUDUL */
+/* =================================
+   JUDUL
+================================= */
 
 h1,
 h2,
@@ -121,7 +131,9 @@ h2 em {
     color: #79555a;
 }
 
-/* INPUT */
+/* =================================
+   INPUT
+================================= */
 
 form {
     max-width: 420px;
@@ -145,7 +157,9 @@ input:focus {
     border-color: var(--wine3);
 }
 
-/* BUTTON */
+/* =================================
+   BUTTON
+================================= */
 
 button {
     border: 0;
@@ -174,7 +188,9 @@ button:hover {
     margin-top: 35px;
 }
 
-/* HALAMAN UCAPAN */
+/* =================================
+   HALAMAN UCAPAN
+================================= */
 
 .hidden {
     display: none !important;
@@ -216,7 +232,9 @@ h2 {
     color: var(--wine);
 }
 
-/* FOTO UTAMA */
+/* =================================
+   FOTO UTAMA
+================================= */
 
 .main-photo {
     max-width: 370px;
@@ -242,7 +260,9 @@ h2 {
     padding: 12px 5px 5px;
 }
 
-/* UCAPAN */
+/* =================================
+   UCAPAN
+================================= */
 
 .message {
     max-width: 650px;
@@ -257,7 +277,9 @@ h2 {
     margin-bottom: 18px;
 }
 
-/* PENUTUP */
+/* =================================
+   PENUTUP
+================================= */
 
 .closing {
     margin: 38px auto 45px;
@@ -281,7 +303,9 @@ h2 {
     color: #a47776;
 }
 
-/* GALERI */
+/* =================================
+   GALERI KENANGAN
+================================= */
 
 .memories {
     border-top: 1px solid #ead8d0;
@@ -310,31 +334,55 @@ h2 {
     box-shadow: 0 5px 16px #4b101f18;
 }
 
-/* MUSIK */
+/* =================================
+   MUSIK - POSISI DI ATAS UCAPAN
+================================= */
 
 .music-box {
-    margin: 38px auto 25px;
-    padding: 24px 18px;
-    background: #f7eee8;
-    border-radius: 16px;
+    margin: 28px auto 30px;
+    padding: 27px 22px;
+    background: linear-gradient(
+        145deg,
+        #fff8f1,
+        #f3e5dc
+    );
+    border: 1px solid rgba(215,180,123,.7);
+    border-radius: 18px;
     max-width: 540px;
+    box-shadow: 0 10px 30px rgba(75,16,31,.09);
+    transition: .3s ease;
+}
+
+.music-box:hover {
+    box-shadow: 0 14px 35px rgba(75,16,31,.14);
+    border-color: var(--gold);
+}
+
+.music-box .eyebrow {
+    color: #a47776;
+    font-size: 9px;
+    letter-spacing: 3px;
 }
 
 .music-title {
     color: var(--wine);
-    font-size: 23px;
-    margin: 12px 0 3px;
+    font-size: 25px;
+    margin: 13px 0 4px;
 }
 
 .artist {
     font-size: 12px;
     color: #98636a;
-    margin-bottom: 15px;
+    margin-bottom: 19px;
+    letter-spacing: .5px;
 }
 
-audio {
+.music-box audio {
+    display: block;
     width: 100%;
-    height: 38px;
+    height: 42px;
+    border-radius: 30px;
+    outline: none;
 }
 
 .music-box small {
@@ -342,10 +390,12 @@ audio {
     color: #896b6d;
     font-size: 11px;
     line-height: 1.7;
-    margin-top: 12px;
+    margin-top: 15px;
 }
 
-/* TOMBOL KEMBALI */
+/* =================================
+   TOMBOL KEMBALI
+================================= */
 
 .back-button {
     background: transparent;
@@ -358,7 +408,9 @@ audio {
     color: white;
 }
 
-/* ANIMASI UCAPAN */
+/* =================================
+   ANIMASI UCAPAN
+================================= */
 
 .reveal {
     opacity: 0;
@@ -373,7 +425,9 @@ audio {
     transform: translateY(0);
 }
 
-/* KELopak BUNGA */
+/* =================================
+   ANIMASI KELOPAK BUNGA
+================================= */
 
 .petal-layer {
     position: fixed;
@@ -414,7 +468,9 @@ audio {
 
 }
 
-/* RESPONSIVE */
+/* =================================
+   RESPONSIVE HP
+================================= */
 
 @media(max-width:560px) {
 
@@ -447,7 +503,26 @@ audio {
         height: 220px;
     }
 
+    /* MUSIK DI HP */
+
+    .music-box {
+        margin: 24px auto 27px;
+        padding: 23px 15px;
+    }
+
+    .music-title {
+        font-size: 22px;
+    }
+
+    .music-box audio {
+        height: 40px;
+    }
+
 }
+
+/* =================================
+   AKSESIBILITAS
+================================= */
 
 @media(prefers-reduced-motion:reduce) {
 
